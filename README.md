@@ -75,7 +75,7 @@ The Vercel deployment uses [Vercel Web Analytics](https://vercel.com/docs/analyt
 The web page plays **"I Root" by Michael Nau**, streamed by SoundCloud through an invisible embedded player and controlled with the [Widget API](https://developers.soundcloud.com/docs/api/html5-widget); nothing is downloaded or rehosted. There are no music controls on the page.
 
 - On load the page asks the player to start. If the browser allows sound without a tap, the bouquet fades in with the music straight away.
-- If the browser holds sound back (most phones, and many desktop browsers on a first visit), a black screen shows a light green **Open** button. That tap starts the song and the bloom together.
+- If the browser holds sound back (most phones, and many desktop browsers on a first visit), a black screen shows a pink-red **Open** button. That tap starts the song and the bloom together.
 - If a browser still refuses, the next tap anywhere on the page asks again. Playback is never retried on its own.
 - The song starts over when it ends. If the player can't load, the flowers open quietly.
 
